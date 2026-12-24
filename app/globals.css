@@ -8,8 +8,8 @@
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --color-brand: #d87d4a;
-  --color-brand-hover: #fbaf85;
+  --color-brand: #b85c2e;
+  --color-brand-hover: #a34f24;
   --color-brand-dark: #4c4c4c;
   --color-surface: #f1f1f1;
   --color-surface-muted: #fafafa;
@@ -50,3 +50,4 @@ body {
   color: var(--foreground);
   font-family: "Manrope", sans-serif;
 }
+

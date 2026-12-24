@@ -63,6 +63,9 @@ export interface ResponsivePictureProps {
   className?: string;
   imageClassName?: string;
   imageOverride?: string;
+  priority?: boolean;
+  width?: number;
+  height?: number;
 }
 
 export type Category = "headphones" | "speakers" | "earphones";
@@ -196,3 +199,4 @@ export type AdminProductFormState = {
 export type CartQuantityBadgeProps = {
   count: number;
 };
+

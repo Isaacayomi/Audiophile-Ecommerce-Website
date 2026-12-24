@@ -10,6 +10,9 @@ const ResponsivePicture = ({
   className,
   imageClassName,
   imageOverride,
+  priority,
+  width,
+  height,
 }: ResponsivePictureProps) => {
   const overrideSrc =
     imageOverride && imageOverride.startsWith("data:") ? imageOverride : "";
@@ -21,6 +24,11 @@ const ResponsivePicture = ({
       <img
         src={overrideSrc || mobileSrc}
         alt={alt}
+        width={width}
+        height={height}
+        loading={priority ? "eager" : "lazy"}
+        fetchPriority={priority ? "high" : undefined}
+        decoding="async"
         className={`h-auto w-full ${imageClassName ?? ""}`}
       />
     </picture>
@@ -28,3 +36,4 @@ const ResponsivePicture = ({
 };
 
 export default ResponsivePicture;
+

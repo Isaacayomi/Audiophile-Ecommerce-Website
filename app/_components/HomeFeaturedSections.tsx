@@ -25,6 +25,8 @@ const HomeFeaturedSections = () => {
             tabletSrc="/assets/home/tablet/image-speaker-zx9.png"
             desktopSrc="/assets/home/desktop/image-speaker-zx9.png"
             alt="ZX9 speaker"
+            width={756}
+            height={918}
           />
         </RhythmItem>
 
@@ -107,3 +109,4 @@ const HomeFeaturedSections = () => {
 };
 
 export default HomeFeaturedSections;
+
