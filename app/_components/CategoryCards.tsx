@@ -34,7 +34,7 @@ const CategoryCards = ({ className = "" }: BestGearSectionProps) => {
             </h2>
             <Link
               href={`/${category.slug}`}
-              className="inline-flex items-center gap-3.25 text-label font-bold uppercase tracking-copy text-black/50 transition-colors hover:text-brand"
+              className="inline-flex items-center gap-3.25 text-label font-bold uppercase tracking-copy text-black/70 transition-colors hover:text-brand"
             >
               Shop
               <Image
@@ -52,3 +52,4 @@ const CategoryCards = ({ className = "" }: BestGearSectionProps) => {
 };
 
 export default CategoryCards;
+

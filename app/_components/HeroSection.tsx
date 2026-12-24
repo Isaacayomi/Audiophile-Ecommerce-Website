@@ -24,6 +24,9 @@ const HeroSection = () => {
             tabletSrc="/assets/home/tablet/image-header.jpg"
             desktopSrc="/assets/home/desktop/image-hero.jpg"
             alt="XX99 Mark II headphones"
+            priority
+            width={1440}
+            height={729}
             className="absolute inset-0"
             imageClassName="h-full w-full object-cover object-center md:object-center lg:object-center"
           />
@@ -74,3 +77,4 @@ const HeroSection = () => {
 };
 
 export default HeroSection;
+
